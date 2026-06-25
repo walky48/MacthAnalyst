@@ -1,0 +1,4 @@
+anthropic
+gradio
+requests
+python-dotenv
